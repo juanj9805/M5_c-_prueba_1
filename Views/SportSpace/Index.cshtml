@@ -1,0 +1,24 @@
+@model IEnumerable<SportSpace>
+
+<div class="row">
+    <a class="btn btn-success mb-3" asp-controller="SportSpace" asp-action="Create">Create</a>
+    <div class="col-12 row g-3">
+        @foreach (var ss in Model)
+        {
+            <div class="col-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img class="card-img img" style="height: 160px" src="@ss.Img" alt="">
+                    </div>
+                    <div class="card-body">
+                        <td>@ss.Name</td>
+                        <td>@ss.TypeSport</td>  
+                    </div>
+                    <div class="card-footer">
+                        <a class="btn btn-warning" asp-controller="SportSpace" asp-action="Update" asp-route-id="@ss.Id">Edit</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

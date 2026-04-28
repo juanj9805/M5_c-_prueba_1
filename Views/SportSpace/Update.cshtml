@@ -1,0 +1,20 @@
+@model SportSpace
+
+<div class="row">
+    <div class="col-12">
+        <form asp-controller="SportSpace" asp-action="Update" method="post">
+            <input asp-for="Id" type="hidden">
+            <label asp-for="Name" for="" class="form-label">Name</label>
+            <input asp-for="Name" type="text" class="form-control">
+            <label asp-for="TypeSport" for="" class="form-label">TypeSport</label>
+            <select asp-for="TypeSport" asp-items="Html.GetEnumSelectList<TypeSport>()" class="form-select">
+                <option value="">Select Sport</option>
+            </select>
+            <label asp-for="Capacity" for="" class="form-label">Capacity</label>
+            <input asp-for="Capacity" type="text" class="form-control">
+            <label asp-for="Img" for="" class="form-label">Img</label>
+            <input asp-for="Img" type="text" class="form-control">
+            <button class="btn btn-success">Update</button>
+        </form>
+    </div>
+</div>

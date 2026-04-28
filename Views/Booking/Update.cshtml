@@ -1,0 +1,18 @@
+@model Booking
+
+<div class="row">
+    <div class="col-12">
+        <form asp-controller="Booking" asp-action="Create" method="post">
+            <input asp-for="Id" type="hidden">
+            <label asp-for="UserId" for="" class="form-label">UserId</label>
+            <input asp-for="UserId" type="text" class="form-control">
+            <label asp-for="SportSpaceId" for="" class="form-label">SportSpaceId</label>
+            <input asp-for="SportSpaceId" type="text" class="form-control">
+            <label asp-for="DateStart" for="" class="form-label">DateStart</label>
+            <input asp-for="DateStart" type="date" class="form-control">
+            <label asp-for="DateEnd" for="" class="form-label">DateEnd</label>
+            <input asp-for="DateEnd" type="date" class="form-control">
+            <button class="btn btn-success">Update</button>
+        </form>
+    </div>
+</div>
